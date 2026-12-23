@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Ghostly</string>
+    <string name="accessibility_service_label">Ghostly Task Agent</string>
+    <string name="accessibility_service_description">Allows Ghostly to read screen controls and perform taps, typing, and scrolling only when you ask it to automate a task such as opening apps or installing from Play Store. Sensitive steps like passwords and payments always pause for your confirmation.</string>
+    <string name="notif_channel_wake_name">Ghostly Wake Listener</string>
+    <string name="notif_channel_wake_desc">Keeps Ghostly listening for your wake word in the background.</string>
+    <string name="notif_channel_overlay_name">Ghostly Floating Assistant</string>
+    <string name="notif_channel_overlay_desc">Shows the bottom-right Ghostly assistant popup over other apps.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Ghostly",
+  "description": "Voice-activated AI assistant with Gemini and Groq keys, bottom-right floating vision popup, and device automation agent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
